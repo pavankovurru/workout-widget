@@ -1,0 +1,28 @@
+{
+ "skill": "ee0a3a74.e6e0a5c3",
+ "harness": "1.1",
+ "name": "Workout",
+ "prompt": "A playful, tactile widget for my 5-day lift and run plan in a chunky, toy-like style with huge bold type. It shows today by default and I can change the day on the widget; one exercise at a time with step x of n, back and next, images and instructions, and the three equipment versions. Everything aligned and symmetrical, using the space well. A palette button cycles 10 color themes. Tapping a photo opens it full size, for each of the 3 equipment versions.",
+ "look": {
+  "level": 4,
+  "style": "Toy dial",
+  "idea": "Which move, how far through, how to",
+  "hero": "A thick coral dial that fills step by step",
+  "archetype": "ring",
+  "palette": "deep violet, coral keys on solid slabs, white ink",
+  "type": "rounded, dial 34 bold, name 20 bold, steps 13"
+ },
+ "hosts": [
+  "raw.githubusercontent.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
