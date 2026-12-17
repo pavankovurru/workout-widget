@@ -1,5 +1,7 @@
 # Workout widget
 
+**Full plan with every exercise:** [5-day lift and run plan](https://claude.ai/artifact/V5LKHmksnyUKwfc1ZLGX7e)
+
 Code and exercise photos for my Workout iPhone widget (Claude).
 
 - `widget/` holds the widget's code (`widget.js`) and settings (`widget.json`).
