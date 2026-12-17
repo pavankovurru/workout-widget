@@ -1,6 +1,6 @@
 # Workout widget
 
-**Full plan with every exercise:** [5-day lift and run plan](https://claude.ai/artifact/V5LKHmksnyUKwfc1ZLGX7e)
+**Full plan with every exercise:** [5-day lift and run plan](https://pavankovurru.github.io/workout-widget/) (the page's source is `docs/index.html`)
 
 Code and exercise photos for my Workout iPhone widget (Claude).
 
